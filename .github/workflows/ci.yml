@@ -1,0 +1,18 @@
+name: Validate Skill, MCP & bigejia.v1 Schema
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --check mcp/stdio-bridge.mjs
+      - run: node scripts/validate-bigejia.mjs schemas/bigejia.v1.example.json
+      - run: node -e "for (const f of ['mcp/glama.json','mcp/package.json','mcp/clients/streamable-http.json','mcp/clients/claude-desktop-stdio.json','schemas/bigejia.v1.schema.json','schemas/bigejia.v1.example.json']) JSON.parse(require('fs').readFileSync(f,'utf8')); console.log('All JSON files valid');"

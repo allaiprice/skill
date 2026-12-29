@@ -1,0 +1,24 @@
+{
+  "name": "@allaiprice/mcp",
+  "version": "2.1.0",
+  "description": "Zero-dependency stdio-to-Streamable-HTTP bridge for AllAIPrice keyless public MCP (20 tools, https://allaiprice.com/api/mcp)",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://allaiprice.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/allaiprice/skill.git",
+    "directory": "mcp"
+  },
+  "bin": {
+    "allaiprice-mcp": "./stdio-bridge.mjs"
+  },
+  "files": [
+    "stdio-bridge.mjs",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["mcp", "ai-pricing", "chatgpt", "claude", "llm-pricing", "price-comparison", "allaiprice"]
+}

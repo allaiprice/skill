@@ -1,0 +1,32 @@
+{
+  "format": "bigejia.v1",
+  "shopName": "Example AI Store",
+  "shopUrl": "https://shop.example.com",
+  "currency": "CNY",
+  "updatedAt": "2026-12-30T00:00:00Z",
+  "paymentRails": ["alipay_wechat", "usdt_crypto"],
+  "items": [
+    {
+      "id": "chatgpt-plus-1m",
+      "title": "ChatGPT Plus 1个月独享直充（质保30天）",
+      "price": 118.0,
+      "inStock": true,
+      "stock": 42,
+      "warrantyDays": 30,
+      "warrantyText": "30天质保",
+      "fulfillment": "direct_topup",
+      "url": "https://shop.example.com/product/chatgpt-plus-1m"
+    },
+    {
+      "id": "claude-pro-1m",
+      "title": "Claude Pro 官方代充 1个月（满月质保）",
+      "price": 135.0,
+      "inStock": true,
+      "stock": 18,
+      "warrantyDays": 30,
+      "warrantyText": "30天质保",
+      "fulfillment": "direct_topup",
+      "url": "https://shop.example.com/product/claude-pro-1m"
+    }
+  ]
+}

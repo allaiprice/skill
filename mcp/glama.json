@@ -1,0 +1,15 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["allaiprice"],
+  "name": "AllAIPrice",
+  "description": "Independent, keyless, read-only global AI price comparison, API relay forensic verification reports, official regional pricing, 70+ coding plans, 30+ startup cloud credits, crypto U-Cards, ecosystem radar, and fraud blacklist MCP server (20 tools, CC BY 4.0).",
+  "homepage": "https://allaiprice.com",
+  "license": "CC-BY-4.0",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://allaiprice.com/api/mcp"
+  },
+  "authentication": "none",
+  "discoveryManifest": "https://allaiprice.com/.well-known/mcp.json",
+  "priceRadarManifest": "https://allaiprice.com/.well-known/price-radar.json"
+}
