@@ -1,5 +1,5 @@
 {
-  "name": "@allaiprice/mcp",
+  "name": "allaiprice-mcp",
   "version": "2.1.0",
   "description": "Zero-dependency stdio-to-Streamable-HTTP bridge for AllAIPrice keyless public MCP (20 tools, https://allaiprice.com/api/mcp)",
   "type": "module",

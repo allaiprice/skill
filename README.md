@@ -53,7 +53,7 @@ url = "https://allaiprice.com/api/mcp"
   "mcpServers": {
     "allaiprice": {
       "command": "npx",
-      "args": ["-y", "@allaiprice/mcp"]
+      "args": ["-y", "allaiprice-mcp"]
     }
   }
 }

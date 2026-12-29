@@ -2,7 +2,7 @@
   "mcpServers": {
     "allaiprice": {
       "command": "npx",
-      "args": ["-y", "@allaiprice/mcp"]
+      "args": ["-y", "allaiprice-mcp"]
     }
   }
 }
